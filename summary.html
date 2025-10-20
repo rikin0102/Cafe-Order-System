@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Summary</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            width: 60%;
+            background-color: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #ff6b6b;
+            color: #fff;
+        }
+        h2 {
+            color: #333;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            padding: 10px 20px;
+            background-color: #ff6b6b;
+            color: #fff;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+        a:hover {
+            background-color: #ff3b3b;
+        }
+    </style>
+</head>
+<body>
+    <h1>Order Summary</h1>
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Quantity</th>
+            <th>Cost (Rs)</th>
+        </tr>
+        {% for item, qty, cost in order_list %}
+        <tr>
+            <td>{{ item.capitalize() }}</td>
+            <td>{{ qty }}</td>
+            <td>{{ cost }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <h2>Total Amount: {{ order_total }} Rs</h2>
+    <a href="/">Back to Menu</a>
+</body>
+</html>
