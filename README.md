@@ -16,3 +16,4 @@ This is a console-based interactive cafe ordering application. Users can:
 - Displays order summary in a clean format
 
    git clone https://github.com/rikin0102/cafe-order-system.git
+  project   https://github.com/rikin0102/Cafe-Order-System/blob/main/cafeman.py
