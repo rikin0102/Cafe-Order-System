@@ -15,5 +15,10 @@ This is a console-based interactive cafe ordering application. Users can:
 - Calculates total cost automatically
 - Displays order summary in a clean format
 
+##for generating
+-app.py
+-templates-----index.html
+            ---summary.html
+
    git clone https://github.com/rikin0102/cafe-order-system.git
   project   https://github.com/rikin0102/Cafe-Order-System/blob/main/cafeman.py
